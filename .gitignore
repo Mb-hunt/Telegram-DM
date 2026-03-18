@@ -1,0 +1,16 @@
+# Session files (contain auth tokens)
+*.session
+*.session-journal
+
+# Contact data
+*.csv
+
+# Tracking/log files
+bot_interactions.json
+dm_log.json
+bot.log
+
+# Python
+__pycache__/
+*.pyc
+.env
