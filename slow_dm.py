@@ -46,7 +46,7 @@ My job at Famasi is to give you a free tool where you can upload items you want 
 Do you have other questions or would you like to proceed now?"""
 
 MSG_YES_PROCEED = """To start receiving requests from us, please download the Dispensary app:
-👉 https://dub.sh/UseDispensary
+👉 www.famasi.me/getdispensary
 
 Go ahead and register. Once you're set up, please leave me a message here so I can expedite the verification process or help you set up within 24 hours. 🚀"""
 
